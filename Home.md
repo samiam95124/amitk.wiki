@@ -38,6 +38,11 @@ Screenshots:
 
 ![image](https://user-images.githubusercontent.com/17819866/158952844-52d123bf-dc6b-477f-bfca-5dec0fd71af5.png)
 
+Note:
+
+This repo is backup hosted at:
+
+https://sourceforge.net/projects/petitami/
 
 
 
