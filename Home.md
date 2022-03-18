@@ -24,6 +24,8 @@ Each module of Petit-Ami is independent. You can use only one of them or only a 
  
 Not a "terminal emulator". Each module API level extends the last in a clear and logical way up to the full graphical level.
 
+Screenshots:
+
 ![image](https://user-images.githubusercontent.com/17819866/158952685-cf79c4a4-76de-4f48-af99-3f9d8a102d86.png)
 
 ![image](https://user-images.githubusercontent.com/17819866/158952716-6cd8fee5-58fc-4a56-80a6-43c37c1b31af.png)
