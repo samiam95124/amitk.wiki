@@ -42,7 +42,7 @@ Note:
 
 This repo is backup hosted at:
 
-https://sourceforge.net/projects/petitami/
+https://github.com/samiam95124/petit-ami
 
 
 
